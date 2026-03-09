@@ -13,6 +13,7 @@ print(data.head())
 # data visualization
 sns.countplot(x='Survived', data=data)
 plt.title("Survival Count")
+plt.savefig("survival_count.png")
 plt.show()
 
 le=LabelEncoder()
